@@ -1,0 +1,136 @@
+
+Loadings:
+                           Comp.1 Comp.2 Comp.3 Comp.4 Comp.5 Comp.6 Comp.7 Comp.8 Comp.9 Comp.10
+behavior_sexualRisk         0.103         0.250  0.150  0.544  0.230  0.589  0.225         0.201 
+behavior_eating                          -0.512  0.196 -0.207  0.579                       0.409 
+behavior_personalHygine     0.218  0.179 -0.278 -0.292 -0.238  0.160  0.249  0.272  0.153        
+intention_aggregation       0.127        -0.335 -0.488  0.184  0.180               -0.466 -0.224 
+intention_commitment                     -0.363         0.626        -0.168 -0.454  0.190 -0.164 
+attitude_consistency               0.161 -0.290  0.227 -0.263 -0.411  0.632 -0.317 -0.111 -0.116 
+attitude_spontaneity                     -0.403  0.497  0.103 -0.198 -0.123  0.396  0.239 -0.223 
+norm_significantPerson             0.428                       0.132        -0.153  0.299        
+norm_fulfillment                   0.492                                                         
+perception_vulnerability           0.446  0.120  0.246               -0.156 -0.105 -0.159  0.110 
+perception_severity                0.479         0.103               -0.156                      
+motivation_strength         0.194  0.128 -0.172 -0.311        -0.545 -0.139  0.155  0.114  0.637 
+motivation_willingness      0.345               -0.128                0.155         0.402        
+socialSupport_emotionality  0.364         0.108        -0.133        -0.121         0.253 -0.360 
+socialSupport_appreciation  0.343 -0.111  0.109        -0.186               -0.356  0.242        
+socialSupport_instrumental  0.321 -0.177         0.206 -0.115               -0.317 -0.145  0.133 
+empowerment_knowledge       0.367        -0.124  0.112                       0.245 -0.365        
+empowerment_abilities       0.381                0.127               -0.122  0.208 -0.104 -0.134 
+empowerment_desires         0.352                0.224  0.122                      -0.245  0.180 
+                           Comp.11 Comp.12 Comp.13 Comp.14 Comp.15 Comp.16 Comp.17 Comp.18 Comp.19
+behavior_sexualRisk                                         0.254   0.147                         
+behavior_eating                            -0.267   0.204   0.152                                 
+behavior_personalHygine    -0.359   0.165   0.338  -0.372  -0.165           0.166   0.130  -0.164 
+intention_aggregation       0.318  -0.314   0.140   0.164                          -0.156         
+intention_commitment       -0.343   0.170          -0.108                                         
+attitude_consistency                0.108  -0.130   0.182                                         
+attitude_spontaneity        0.227  -0.306   0.304                                                 
+norm_significantPerson      0.585   0.455   0.133  -0.179                  -0.136  -0.190   0.146 
+norm_fulfillment           -0.205  -0.264                          -0.244  -0.692   0.146  -0.217 
+perception_vulnerability                                   -0.397   0.612   0.198  -0.133  -0.178 
+perception_severity        -0.109  -0.232          -0.101   0.373  -0.280   0.520   0.172   0.334 
+motivation_strength                                 0.107   0.126   0.106                         
+motivation_willingness      0.178  -0.368  -0.515          -0.372  -0.226   0.125  -0.102         
+socialSupport_emotionality  0.104   0.136           0.450   0.174   0.296           0.519         
+socialSupport_appreciation -0.229  -0.250   0.371   0.115                  -0.163  -0.409   0.388 
+socialSupport_instrumental  0.247  -0.192          -0.568   0.229   0.116           0.241  -0.327 
+empowerment_knowledge               0.181  -0.302  -0.231  -0.147   0.126  -0.295           0.567 
+empowerment_abilities      -0.134   0.292  -0.166   0.101   0.380  -0.112          -0.542  -0.387 
+empowerment_desires                 0.179   0.352   0.260  -0.412  -0.498   0.127   0.168         
+
+               Comp.1 Comp.2 Comp.3 Comp.4 Comp.5 Comp.6 Comp.7 Comp.8 Comp.9 Comp.10 Comp.11 Comp.12
+SS loadings     1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000  1.000   1.000   1.000   1.000
+Proportion Var  0.053  0.053  0.053  0.053  0.053  0.053  0.053  0.053  0.053   0.053   0.053   0.053
+Cumulative Var  0.053  0.105  0.158  0.211  0.263  0.316  0.368  0.421  0.474   0.526   0.579   0.632
+               Comp.13 Comp.14 Comp.15 Comp.16 Comp.17 Comp.18 Comp.19
+SS loadings      1.000   1.000   1.000   1.000   1.000   1.000   1.000
+Proportion Var   0.053   0.053   0.053   0.053   0.053   0.053   0.053
+Cumulative Var   0.684   0.737   0.789   0.842   0.895   0.947   1.000
+
+
+The scree plot shows that the PCA was reasonably succesfull because the first two components explain significantly more variance than the other components. Across the components, no one variable stands out as having particularly impactful loading variables. The first PC focuses on the social support and empowerment features while the second component focuses on the different norm and perception variables. This also further indicates that features in the same category are correlated with each other.
+
+
+
+Call:
+factanal(x = noCategorical, factors = 5, rotation = "varimax")
+
+Uniquenesses:
+       behavior_sexualRisk            behavior_eating    behavior_personalHygine 
+                     0.919                      0.900                      0.262 
+     intention_aggregation       intention_commitment       attitude_consistency 
+                     0.671                      0.953                      0.794 
+      attitude_spontaneity     norm_significantPerson           norm_fulfillment 
+                     0.827                      0.432                      0.125 
+  perception_vulnerability        perception_severity        motivation_strength 
+                     0.181                      0.148                      0.720 
+    motivation_willingness socialSupport_emotionality socialSupport_appreciation 
+                     0.394                      0.118                      0.005 
+socialSupport_instrumental      empowerment_knowledge      empowerment_abilities 
+                     0.253                      0.032                      0.144 
+       empowerment_desires 
+                     0.280 
+
+Loadings:
+                           Factor1 Factor2 Factor3 Factor4 Factor5
+motivation_willingness      0.651           0.386  -0.132  -0.102 
+socialSupport_emotionality  0.783           0.342  -0.179  -0.341 
+socialSupport_appreciation  0.870  -0.162   0.108  -0.411   0.175 
+socialSupport_instrumental  0.833  -0.202                         
+empowerment_knowledge       0.760           0.406   0.468         
+empowerment_abilities       0.833   0.126   0.287   0.179  -0.181 
+empowerment_desires         0.825                   0.192         
+norm_significantPerson     -0.185   0.687   0.175  -0.143  -0.102 
+norm_fulfillment                    0.912   0.121                 
+perception_vulnerability    0.130   0.889                         
+perception_severity                 0.912                         
+behavior_personalHygine     0.234   0.167   0.768  -0.139   0.213 
+intention_aggregation                       0.569                 
+behavior_sexualRisk         0.204   0.161                         
+behavior_eating                             0.127   0.110   0.257 
+intention_commitment                                0.157   0.104 
+attitude_consistency                0.199                   0.390 
+attitude_spontaneity                       -0.101   0.383         
+motivation_strength         0.248   0.131   0.441                 
+
+               Factor1 Factor2 Factor3 Factor4 Factor5
+SS loadings      4.674   3.145   1.741   0.761   0.520
+Proportion Var   0.246   0.166   0.092   0.040   0.027
+Cumulative Var   0.246   0.412   0.503   0.543   0.571
+
+Test of the hypothesis that 5 factors are sufficient.
+The chi square statistic is 104.94 on 86 degrees of freedom.
+The p-value is 0.0808 
+
+
+The best factor explains about a quarter of the total variance. Three factors have SS loading values greater than 1, indicating that they are significant and explain more variance then any individual variable in the original dataset. Similar to the PCA, the social support and empowerment variables have similar loadings for the first factor. Generally, if two traits are far apart in their loadings for a factor that indicates a negative correlation, while close loadings indicate positive correlation between the two. Cumulatively, the 3 significant factors explain half of this datas variance, so it was reasonably succesfull.
+
+
+Normal distribution log likelihood:
+'log Lik.' -131.9418 (df=2)
+
+Lognormal distribution log likelihood:
+'log Lik.' -131.9418 (df=2)
+
+Poisson distribution log likelihood:
+'log Lik.' -149.2431 (df=1)
+
+GMM log likelihood
+[1] -164.5221
+
+Normal distribution BIC:
+[1] 272.4369
+
+Lognormal distribution BIC:
+[1] 290.5526
+
+Poisson distribution BIC:
+[1] 302.7629
+
+GMM BIC
+[1] 346.1509
+
+The normal distribution had a log likelihood closer to 0 and the lowest BIC, indicating that it is the best model out of these 4 for the distribution of attitude consistency. Out of the 4, GMM had the worst log likelihood and BIC scores, meaning that there is no evidence for latency with this variable.

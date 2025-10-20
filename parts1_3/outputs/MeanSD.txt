@@ -1,0 +1,2 @@
+Mean: 496.7236
+Standard deviation: 288.6334420260603

@@ -1,0 +1,35 @@
+Petal size (length*width) vs species ANOVA results:
+
+Normal iris data:
+             Df Sum Sq Mean Sq F value Pr(>F)    
+species       2 2988.9  1494.4   683.4 <2e-16 ***
+Residuals   147  321.5     2.2                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Misclassified iris data:
+             Df Sum Sq Mean Sq F value Pr(>F)    
+species       2   2310  1154.7   169.6 <2e-16 ***
+Residuals   147   1001     6.8                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Randomly classified iris data:
+             Df Sum Sq Mean Sq F value Pr(>F)
+species       2      1   0.383   0.017  0.983
+Residuals   147   3310  22.514               
+
+
+SM noise iris data:
+             Df Sum Sq Mean Sq F value Pr(>F)    
+species       2 3139.9  1570.0   701.1 <2e-16 ***
+Residuals   147  329.2     2.2                   
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+ This simple ANOVA is not sensitive to the misclassifications or noise datasets, with the P values being extremely low along with the normal data. However, the randomly classified data resulted in a P value of almost one, which would be expected.
+
+The plots comparing attractiveness and likelyhood to buy for each iris color indicates that attractiveness and percent of flowers sold is the same for each color. However, the average likelytobuy value is much higher for blue and red flowers, indicating that the likelytobuy ranking is not indicative of actual customer behavior.

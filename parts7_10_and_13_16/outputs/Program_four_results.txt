@@ -1,0 +1,91 @@
+MANOVA results:
+          Df  Pillai approx F num Df den Df    Pr(>F)    
+ca_cervix  1 0.29346   9.4145      3     68 2.765e-05 ***
+Residuals 70                                             
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+
+Individual ANOVA results from MANOVA:
+ Response behavior_sexualRisk :
+            Df Sum Sq Mean Sq F value   Pr(>F)   
+ca_cervix    1  9.681  9.6807  7.5028 0.007808 **
+Residuals   70 90.319  1.2903                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response behavior_eating :
+            Df Sum Sq Mean Sq F value  Pr(>F)  
+ca_cervix    1  15.89 15.8918  2.9276 0.09151 .
+Residuals   70 379.98  5.4283                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+ Response behavior_personalHygine :
+            Df Sum Sq Mean Sq F value   Pr(>F)   
+ca_cervix    1  90.79  90.794  11.295 0.001262 **
+Residuals   70 562.71   8.039                    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+These MANOVA results indicate that both sexual risk and personal hygiene are correlated with cervical cancer at the 0.001 level, while eating only had a P value of 0.09. Combining the three results in by far the lowest P value, multiple orders of magnitude smaller than the correlation of any individual factors
+
+
+
+Multiple regression for all individuals:
+Call:
+lm(formula = motivation_willingness ~ socialSupport_emotionality + 
+    socialSupport_appreciation + socialSupport_instrumental, 
+    data = mainData)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.1564 -2.1474  0.3501  1.4851  7.2453 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                  3.3129     0.9270   3.574 0.000653 ***
+socialSupport_emotionality   0.4981     0.1227   4.058 0.000130 ***
+socialSupport_appreciation   0.3253     0.2115   1.538 0.128679    
+socialSupport_instrumental   0.0330     0.1199   0.275 0.783958    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.921 on 68 degrees of freedom
+Multiple R-squared:  0.5211,	Adjusted R-squared:    0.5 
+F-statistic: 24.67 on 3 and 68 DF,  p-value: 6.525e-11
+
+
+Multiple regression only for those with cancer:
+Call:
+lm(formula = motivation_willingness ~ socialSupport_emotionality + 
+    socialSupport_appreciation + socialSupport_instrumental, 
+    data = cancerOnlyData)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.0432 -1.5152 -0.6108  1.4331  7.9603 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)
+(Intercept)                 1.36609    2.71187   0.504    0.621
+socialSupport_emotionality  0.48557    0.29596   1.641    0.119
+socialSupport_appreciation  0.52450    0.40668   1.290    0.214
+socialSupport_instrumental  0.04289    0.27500   0.156    0.878
+
+Residual standard error: 4.146 on 17 degrees of freedom
+Multiple R-squared:  0.3024,	Adjusted R-squared:  0.1793 
+F-statistic: 2.457 on 3 and 17 DF,  p-value: 0.09821
+
+When including those with and without cancer, social support can be a predictor for willingness, with a highly significant p value. However, only the emotionality aspect of social support appears to play a role in this, being the only individual variable with a significant p value. However, the R2 of this model is poor at 0.5, indicating it is not a very good predictor. When only looking at those with cervical cancer, their is no predictive value with an even lower R2 and no significant P values.
+
+
+ANCOVA with cancer as the dependent variable and the social support composite as the covariate:
+                      Df Sum Sq Mean Sq F value Pr(>F)  
+attitude_consistency   1  0.234  0.2341   1.212 0.2748  
+socialSupport_average  1  1.312  1.3122   6.793 0.0112 *
+Residuals             69 13.329  0.1932                 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+attitude_consistency is not a significant predictor of cancer when controlling for social support, with a p value of 0.27. However, the opposite (social support as a predictor for cancer) is significant with a p value of 0.011

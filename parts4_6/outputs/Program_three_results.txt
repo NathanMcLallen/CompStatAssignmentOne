@@ -1,0 +1,96 @@
+ANOVA results comparing charges between different regions (NW, NE, SW, SE) 
+
+One-way analysis of variance (ANOVA) test
+-----------------------------------------
+Population details:
+    parameter of interest:   Means
+    value under h_0:         "all equal"
+    point estimate:          NaN
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    p-value:                     0.0309
+
+Details:
+    number of observations: [324, 325, 364, 325]
+    F statistic:            2.96963
+    degrees of freedom:     (3, 1334)
+
+T test results (p values, no correction)
+NE/NW: 0.25966714457016593
+NE/SE: 0.17327647641055272
+NE/SW: 0.23725708144582283
+NW/SE: 0.016935354951953766
+NW/SW: 0.9366079155294429
+SE/SW: 0.015430651095691287
+
+T test results (p values, Bonferroni correction)
+NE/NW: 1.0
+NE/SE: 1.0
+NE/SW: 1.0
+NW/SE: 0.10161212971172259
+NW/SW: 1.0
+SE/SW: 0.09258390657414772
+
+T test results (p values, BH correction)
+NE/NW: 0.3116005734841991
+NE/SE: 0.3116005734841991
+NE/SW: 0.3116005734841991
+NW/SE: 0.050806064855861297
+NW/SW: 0.9366079155294429
+SE/SW: 0.050806064855861297
+
+ T test interpretation:
+The uncorrected P values include 2 below 0.05, Northwest vs Southeast and Southeast vs Southwest.
+After either correction, these 2 are no longer significant at the 0.05 level, although they still
+stand out as significantly lower then the rest
+
+
+Kruskal Wallis results:
+Kruskal-Wallis rank sum test (chi-square approximation)
+-------------------------------------------------------
+Population details:
+    parameter of interest:   Location parameters
+    value under h_0:         "all equal"
+    point estimate:          NaN
+
+Test summary:
+    outcome with 95% confidence: fail to reject h_0
+    one-sided p-value:           0.1923
+
+Details:
+    number of observation in each group: [324, 325, 364, 325]
+    χ²-statistic:                        4.73418
+    rank sums:                           [227126.0, 212793.0, 247671.0, 208201.0]
+    degrees of freedom:                  3
+    adjustment for ties:                 1.0
+
+
+
+Pearson correlation test result: 0.29900819333064765
+
+
+Spearman rank test result: 0.5343921337718459
+
+KS test of normality: Exact one sample Kolmogorov-Smirnov test
+----------------------------------------
+Population details:
+    parameter of interest:   Supremum of CDF differences
+    value under h_0:         0.0
+    point estimate:          0.0789445
+
+Test summary:
+    outcome with 95% confidence: reject h_0
+    two-sided p-value:           <1e-06
+
+Details:
+    number of observations:   1338
+
+
+R2 of Simple linear regression: 0.08940589967885759
+
+ The parametric Pearson test and the non-parametric Spearman rank test both indicated a non-significant correlation 
+between age and insurance charges, however, the paramatric test did have a noticable lower P value which makes sense considering
+that the KS test indicated that the charges don't fit a normal distribution.
+Additionally, the R2 value for the simple linear regression was also very low, further indicating no correlation between age and charges
+Regression is generally appropiate when you want to make predictions for future examples based off of the existing data
